@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Ventes mensuelles (\u20AC)",
+    "values": [12000, 13000, 14000, 30000, 32000, 35000]
+  },
+  {
+    "title": "D\u00E9penses marketing (\u20AC)",
+    "values": [2000, 2000, 2000, 15000, 16000, 17000]
+  },
+  {
+    "title": "Visiteurs mensuels",
+    "values": [2000, 2100, 2200, 5000, 5200, 5500]
+  },
+  {
+    "title": "Taux de conversion (%)",
+    "values": [2.5, 2.6, 2.7, 2.1, 2.0, 1.9]
+  },
+  {
+    "title": "Panier moyen (\u20AC)",
+    "values": [50, 52, 51, 48, 47, 46]
+  },
+  {
+    "title": "Profit estim\u00E9 (\u20AC)",
+    "values": [8000, 9000, 10000, 7000, 6000, 5000]
+  }
+]
